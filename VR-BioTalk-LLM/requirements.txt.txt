@@ -1,0 +1,7 @@
+accelerate
+bitsandbytes
+huggingface-hub
+torch
+peft
+transformers
+ollama
